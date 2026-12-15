@@ -89,3 +89,9 @@ hint - подсказка
 reach - дотянуться, добраться
 unreachable - недостижимый
 structurally - Структурно (как? Структурно)
+divide — делить
+divisible — делимый, «делится» (без остатка подразумевается)
+remainder — остаток
+divisor — делитель
+dividend - делимое
+by — на (как в «делится на 3»: divisible by 3)
