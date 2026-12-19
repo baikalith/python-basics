@@ -95,3 +95,7 @@ remainder — остаток
 divisor — делитель
 dividend - делимое
 by — на (как в «делится на 3»: divisible by 3)
+Блюдо — dish
+Блюда — dishes
+еда — food
+revenue - доход
